@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "3aea0160cf4c46b910c0cf7d7f45fa7c",
+    "content-hash": "97dbf5da2535e84f9ea365d39e1b9691",
     "packages": [
         {
             "name": "apermo/apermo-notify",
@@ -1989,15 +1989,15 @@
         },
         {
             "name": "wpackagist-plugin/wordpress-seo",
-            "version": "28.9",
+            "version": "29.0",
             "source": {
                 "type": "svn",
                 "url": "https://plugins.svn.wordpress.org/wordpress-seo/",
-                "reference": "tags/28.9"
+                "reference": "tags/29.0"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wordpress-seo.28.9.zip"
+                "url": "https://downloads.wordpress.org/plugin/wordpress-seo.29.0.zip"
             },
             "require": {
                 "composer/installers": "^1.0 || ^2.0"
