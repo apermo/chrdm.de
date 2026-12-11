@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "97dbf5da2535e84f9ea365d39e1b9691",
+    "content-hash": "c41cf677110df4b3be87632b15a63b3a",
     "packages": [
         {
             "name": "apermo/apermo-notify",
@@ -1397,34 +1397,40 @@
         },
         {
             "name": "wearerequired/traduttore",
-            "version": "3.2.0",
+            "version": "4.0.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/wearerequired/traduttore.git",
-                "reference": "65e08d6dccbb944f5c094bba3d277b1874f0b89a"
+                "reference": "e88afee2f6ffc466a068fe1acbab9c5d294c4eb4"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/wearerequired/traduttore/zipball/65e08d6dccbb944f5c094bba3d277b1874f0b89a",
-                "reference": "65e08d6dccbb944f5c094bba3d277b1874f0b89a",
+                "url": "https://api.github.com/repos/wearerequired/traduttore/zipball/e88afee2f6ffc466a068fe1acbab9c5d294c4eb4",
+                "reference": "e88afee2f6ffc466a068fe1acbab9c5d294c4eb4",
                 "shasum": ""
             },
             "require": {
                 "ext-json": "*",
                 "ext-zip": "*",
-                "php": ">=7.1",
+                "php": ">=8.3",
                 "wearerequired/traduttore-registry": "^2.0"
             },
             "require-dev": {
-                "dealerdirect/phpcodesniffer-composer-installer": "^0.7.0",
-                "php-stubs/wp-cli-stubs": "^2.4",
-                "phpunit/phpunit": "^7.5.20",
-                "szepeviktor/phpstan-wordpress": "^1.0.2",
-                "wearerequired/coding-standards": "^1.5",
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.0.0",
+                "ergebnis/composer-normalize": "^2.42",
+                "php-stubs/wordpress-tests-stubs": "^6.5",
+                "php-stubs/wp-cli-stubs": "^2.10",
+                "phpstan/extension-installer": "^1.3",
+                "phpstan/phpstan-deprecation-rules": "^1.2",
+                "phpstan/phpstan-phpunit": "^1.4",
+                "swissspidy/phpstan-no-private": "^0.2.0",
+                "szepeviktor/phpstan-wordpress": "^1.3",
+                "wearerequired/coding-standards": "^7.0.2",
                 "wp-cli/extension-command": "^2.0",
                 "wp-cli/rewrite-command": "^2.0",
-                "wp-cli/wp-cli-tests": "^3.0.11",
-                "wpackagist-plugin/glotpress": "^2.3.1"
+                "wp-cli/wp-cli-tests": "^4.2.9",
+                "wpackagist-plugin/glotpress": "^4.0.0",
+                "yoast/phpunit-polyfills": "^2.0.1"
             },
             "suggest": {
                 "wpackagist-plugin/slack": "Send Slack notifications for various events"
@@ -1433,7 +1439,7 @@
             "extra": {
                 "webroot-dir": "app/wordpress-core",
                 "branch-alias": {
-                    "dev-master": "3.x-dev"
+                    "dev-master": "4.x-dev"
                 },
                 "installer-paths": {
                     "vendor/wordpress-plugin/{$name}/": [
@@ -1482,10 +1488,10 @@
             ],
             "support": {
                 "issues": "https://github.com/wearerequired/traduttore/issues",
-                "source": "https://github.com/wearerequired/traduttore/tree/3.2.0"
+                "source": "https://github.com/wearerequired/traduttore/tree/4.0.0"
             },
-            "time": "2022-01-18T17:05:00+00:00",
-            "published-time": "2022-01-18T17:08:51+00:00"
+            "time": "2026-11-30T14:41:12+00:00",
+            "published-time": "2026-11-30T14:43:24+00:00"
         },
         {
             "name": "wearerequired/traduttore-registry",
