@@ -167,7 +167,7 @@ jobs:
               chmod 600 .env
             fi
 
-      - name: Purge Cachify cache
+      - name: Flush rewrite rules and Cachify cache
         uses: appleboy/ssh-action@v1.2.5
         with:
           host: ${{ secrets.DEPLOY_HOST }}
@@ -177,11 +177,17 @@ jobs:
           script: |
             set -eu
             cd ${{ secrets.DEPLOY_PATH }}
+            # Rewrite rules are stored per site and only rebuilt on a flush, so
+            # code that adds or removes routes (e.g. the random content mu-plugin)
+            # would otherwise keep serving the old ones. A soft flush only writes
+            # the DB option; web/.htaccess stays untouched (it is read-only).
             # rsync updates files but does not invalidate the page cache, so
-            # anonymous visitors keep getting pre-deploy pages until purged.
-            # Flush every site in the network; a single site failing must not
-            # fail the deploy. wp-cli.yml already pins --path to web/wp.
+            # anonymous visitors keep getting pre-deploy pages until purged —
+            # purge after the rewrite flush so stale-route pages go too.
+            # A single site failing must not fail the deploy. wp-cli.yml
+            # already pins --path to web/wp.
             for url in $(wp site list --field=url); do
+              wp rewrite flush --url="$url" || true
               wp cachify flush --all-methods --url="$url" || true
             done
 
