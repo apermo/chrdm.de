@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "c41cf677110df4b3be87632b15a63b3a",
+    "content-hash": "e893130f1fc08fca2b9142aa83213bb6",
     "packages": [
         {
             "name": "apermo/apermo-notify",
@@ -108,6 +108,57 @@
             },
             "time": "2026-06-21T21:34:42+00:00",
             "published-time": "2026-06-21T21:34:54+00:00"
+        },
+        {
+            "name": "apermo/food-with-friends",
+            "version": "v0.1.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/apermo/food-with-friends.git",
+                "reference": "fbc60754423571a2bece6467058cfa94cd07afea"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/apermo/food-with-friends/zipball/fbc60754423571a2bece6467058cfa94cd07afea",
+                "reference": "fbc60754423571a2bece6467058cfa94cd07afea",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1",
+                "wearerequired/traduttore-registry": "^2.1"
+            },
+            "require-dev": {
+                "apermo/apermo-coding-standards": "^3.0",
+                "apermo/phpstan-wordpress-rules": "^0.2",
+                "brain/monkey": "^2.6",
+                "phpstan/extension-installer": "^1.4",
+                "phpunit/phpunit": "^11.0",
+                "szepeviktor/phpstan-wordpress": "^2.0",
+                "yoast/phpunit-polyfills": "^3.0"
+            },
+            "type": "wordpress-plugin",
+            "autoload": {
+                "psr-4": {
+                    "Apermo\\FoodWithFriends\\": "src/"
+                }
+            },
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "Christoph Daum",
+                    "email": "me@christoph-daum.de"
+                }
+            ],
+            "description": "Plan a meal with friends: requests, pledges and a shopping list.",
+            "support": {
+                "issues": "https://github.com/apermo/food-with-friends/issues",
+                "source": "https://github.com/apermo/food-with-friends/tree/v0.1.0"
+            },
+            "time": "2026-12-23T11:44:24+00:00",
+            "published-time": "2026-12-23T11:45:15+00:00"
         },
         {
             "name": "apermo/sovereignty",
