@@ -35,6 +35,7 @@
 !/web/app/mu-plugins/debug-upload-trace.php
 !/web/app/mu-plugins/rest-hardening.php
 !/web/app/mu-plugins/disable-random-content.php
+!/web/app/mu-plugins/smtp-mailer.php
 
 # Uploads
 /web/app/uploads/*
