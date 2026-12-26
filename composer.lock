@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "e893130f1fc08fca2b9142aa83213bb6",
+    "content-hash": "0bef1aea748a73e1811b2eb9fdad6ae8",
     "packages": [
         {
             "name": "apermo/apermo-notify",
@@ -111,16 +111,16 @@
         },
         {
             "name": "apermo/food-with-friends",
-            "version": "v0.1.0",
+            "version": "v0.2.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/apermo/food-with-friends.git",
-                "reference": "fbc60754423571a2bece6467058cfa94cd07afea"
+                "reference": "8ba9337ba1842028cb709f1f579d5a643978431f"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/apermo/food-with-friends/zipball/fbc60754423571a2bece6467058cfa94cd07afea",
-                "reference": "fbc60754423571a2bece6467058cfa94cd07afea",
+                "url": "https://api.github.com/repos/apermo/food-with-friends/zipball/8ba9337ba1842028cb709f1f579d5a643978431f",
+                "reference": "8ba9337ba1842028cb709f1f579d5a643978431f",
                 "shasum": ""
             },
             "require": {
@@ -152,13 +152,24 @@
                     "email": "me@christoph-daum.de"
                 }
             ],
-            "description": "Plan a meal with friends: requests, pledges and a shopping list.",
+            "description": "WordPress plugin to plan a meal with friends: guests request items and pledge what they bring, you get the shopping list.",
+            "homepage": "https://github.com/apermo/food-with-friends",
+            "keywords": [
+                "event",
+                "food",
+                "party",
+                "potluck",
+                "raclette",
+                "shopping-list",
+                "wordpress",
+                "wordpress-plugin"
+            ],
             "support": {
                 "issues": "https://github.com/apermo/food-with-friends/issues",
-                "source": "https://github.com/apermo/food-with-friends/tree/v0.1.0"
+                "source": "https://github.com/apermo/food-with-friends"
             },
-            "time": "2026-12-23T11:44:24+00:00",
-            "published-time": "2026-12-23T11:45:15+00:00"
+            "time": "2026-12-26T10:05:13+00:00",
+            "published-time": "2026-12-26T10:05:31+00:00"
         },
         {
             "name": "apermo/sovereignty",
