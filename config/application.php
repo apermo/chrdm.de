@@ -181,6 +181,25 @@ if ($traduttore_secret) {
 }
 
 /**
+ * Outgoing mail via authenticated SMTP (smtp-mailer mu-plugin).
+ *
+ * The domain's mail is hosted at iCloud, whose SPF and DKIM do not cover this
+ * host, so PHP mail() from the server is rejected by Gmail and others. Mail is
+ * relayed through the domain's own provider instead. Credentials live only in
+ * production's .env; without SMTP_HOST the constants stay undefined and
+ * WordPress keeps using PHP mail(), so local development is unaffected.
+ */
+$smtp_host = env('SMTP_HOST');
+if ($smtp_host) {
+    Config::define('SMTP_HOST', $smtp_host);
+    Config::define('SMTP_PORT', (int) (env('SMTP_PORT') ?: 587));
+    Config::define('SMTP_USER', env('SMTP_USER'));
+    Config::define('SMTP_PASSWORD', env('SMTP_PASSWORD'));
+    // The provider only accepts From addresses it owns, so From defaults to the login.
+    Config::define('SMTP_FROM', env('SMTP_FROM') ?: env('SMTP_USER'));
+}
+
+/**
  * Allow WordPress CLI to work.
  *
  * WP-CLI has no HTTP request, so multisite bootstrap fatals unless HTTP_HOST is
