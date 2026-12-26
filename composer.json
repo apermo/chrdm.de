@@ -54,7 +54,7 @@
     "wpackagist-plugin/wp-sentry-integration": "^8.11",
     "wpackagist-plugin/glotpress": "^4.0",
     "wearerequired/traduttore": "^4.0",
-    "apermo/food-with-friends": "^0.1.0"
+    "apermo/food-with-friends": "^0.2.0"
   },
   "require-dev": {
     "apermo/apermo-coding-standards": "^3.0",
