@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "a3bf0fc74c0cb2a17d7babfd61a0f249",
+    "content-hash": "1b035ee76803be5678e452dc2cc9a183",
     "packages": [
         {
             "name": "apermo/apermo-notify",
@@ -1923,24 +1923,6 @@
             },
             "type": "wordpress-plugin",
             "homepage": "https://wordpress.org/plugins/performant-translations/"
-        },
-        {
-            "name": "wpackagist-plugin/progress-planner",
-            "version": "1.10.1",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/progress-planner/",
-                "reference": "tags/1.10.1"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/progress-planner.1.10.1.zip"
-            },
-            "require": {
-                "composer/installers": "^1.0 || ^2.0"
-            },
-            "type": "wordpress-plugin",
-            "homepage": "https://wordpress.org/plugins/progress-planner/"
         },
         {
             "name": "wpackagist-plugin/redirection",

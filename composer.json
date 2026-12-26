@@ -36,7 +36,6 @@
     "lloc/multisite-language-switcher": "^3.0",
     "wpackagist-plugin/optimum-gravatar-cache": "^1.4",
     "wpackagist-plugin/performance-lab": "^4.0",
-    "wpackagist-plugin/progress-planner": "^1.9",
     "wpackagist-plugin/speculation-rules": "^1.6",
     "wpackagist-plugin/wpdeepl": "^2.5",
     "wpackagist-plugin/two-factor": "^0.17",
