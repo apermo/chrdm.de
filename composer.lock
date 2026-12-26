@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "0bef1aea748a73e1811b2eb9fdad6ae8",
+    "content-hash": "a3bf0fc74c0cb2a17d7babfd61a0f249",
     "packages": [
         {
             "name": "apermo/apermo-notify",
@@ -2103,24 +2103,6 @@
             },
             "type": "wordpress-plugin",
             "homepage": "https://wordpress.org/plugins/wp-sentry-integration/"
-        },
-        {
-            "name": "wpackagist-plugin/wp-test-email",
-            "version": "1.1.7",
-            "source": {
-                "type": "svn",
-                "url": "https://plugins.svn.wordpress.org/wp-test-email/",
-                "reference": "tags/1.1.7"
-            },
-            "dist": {
-                "type": "zip",
-                "url": "https://downloads.wordpress.org/plugin/wp-test-email.1.1.7.zip"
-            },
-            "require": {
-                "composer/installers": "^1.0 || ^2.0"
-            },
-            "type": "wordpress-plugin",
-            "homepage": "https://wordpress.org/plugins/wp-test-email/"
         },
         {
             "name": "wpackagist-plugin/wpdeepl",
